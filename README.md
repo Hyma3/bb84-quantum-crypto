@@ -78,7 +78,7 @@ To visualize the intrusion detection mechanics, the script plots the **Cumulativ
 ### Setup
 ```bash
 # Clone the repository
-git clone https://github.com/Hyma3/bb84-quantum-crypto.git
+git clone https://github.com/numaguiot/bb84-quantum-crypto.git
 cd bb84-quantum-crypto
 
 # Create virtual environment
